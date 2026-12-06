@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background: linear-gradient(135deg, #71031D, #03072C);
+    text-align: center;
+}
+.menu {
+    min-height: 100vh;
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+}
+.logo {
+    margin: 120px auto 150px;
+    text-align: center;
+    background: linear-gradient(#8A1C7C, #DA4167);
+    border-radius: 35px;
+    border: 2px solid #b98fa6;
+    padding: 25px 5px;
+    box-shadow: 0 8px 0 #F0BCD4;
+    transform: rotate(-2deg);
+}
+.logo h1 {
+    font-size: clamp(30px, 8vw, 55px);
+    color: #ffe5a0;
+    text-shadow: 3px 4px 3px #48220a;
+    
+}
+.logo span {
+    display: inline-block;
+    margin-top: 10px;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+.buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 40px;
+}
+.buttons button {
+    width: 200px;
+    padding: 18px;
+    font-size: 30px;
+    color: white;
+    border-radius: 9px;
+    cursor: pointer;
+    box-shadow: 0 5px 0 #F0BCD4;
+    transition: 0.2s;
+}
+.buttons button:active {
+    transform: scale(0.95);
+}
+
+.Computer {
+    background: linear-gradient(#78e51e, #39a900);
+    border: 2px solid #368c12;
+}
+.Computer:hover {
+    background: #333533;
+}
+.Local {
+    background: linear-gradient(#64caff, #2878ed);
+    border: 2px solid #2471d1;
+}
+.Local:hover {
+    background: #333533;
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tic-tac-toe game</title>
+    <link rel="icon" type="image/png" href="audio/favicon/favicon.png.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style1.css"/>
+</head>
+<body>
+    <div class="msg-container hide">
+        <i id ="icon"class="fa-solid fa-crown"></i>
+        <audio id="winnerSound" src="audio/won.mp3"></audio>
+        <p id="msg">Winner</p>
+        <button id="new-btn">New Game</button>
+    </div>
+    <main>
+        <audio id="gamemusic" src="audio/winner audio.mp3"></audio>
+        <h1>Tic-Tac-Toe Game</h1>
+        <div class="contaner">
+            <div class="game">
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+            </div>
+        </div>
+        <button class="reset-btn">
+            <i class="fa-solid fa-rotate"></i>
+            reset game
+        </button>
+
+        <div class="social-btn">
+        <a href="home page/index.html" class="home">
+            <i class="fa-regular fa-house"></i>
+            Home
+        </a>
+        </div>
+    </main>
+    <script src="tic.js"></script>
+</body>
+</html>

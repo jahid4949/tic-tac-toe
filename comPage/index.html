@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>comPage</title>
+    <link rel="icon" type="image/png" href="../audio/favicon/favicon.png.png"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div class="msg-container hide">
+        <i id ="icon"class="fa-solid fa-crown"></i>
+        <audio id="winnerSound" src="../audio/won.mp3"></audio>
+        <p id="msg">Winner</p>
+        <button id="new-btn">New Game</button>
+    </div>
+    <main>
+        
+        <h2>You <span>X</span> <span id="vs">vs</span> Computer <span>O</span></h2>
+        <div class="game-container">
+            <div class="board">
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+            </div>
+        </div>
+        <div class="p">
+        <h3 id="status">Your turn(X)</h3>
+        </div>
+        <button id="reset-btn" class="reset-btn">
+            <i class="fa-solid fa-rotate"></i>
+            Reset Game
+        </button>
+        
+    </main>
+    <div class="social-btn">
+        <a href="../home page/index.html" class="home">
+            <i class="fa-regular fa-house"></i>
+            Home
+        </a>
+    </div>
+
+    <script src="com.js"></script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+    
+}
+body {
+    background: linear-gradient(135deg, #00feba, #5b548a);
+    text-align: center;
+}
+h1 {
+    font-size: 80px;
+    font-style: italic;
+    font-weight: 700;
+    color: #FF5A5F;
+    text-shadow: 2px 2px 10px #ffffff;
+}
+.contaner {
+    height: 62vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.game {
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5vmin;
+}
+.box {
+    height: 18vmin;
+    width: 18vmin;
+    border: none;
+    border-radius: 1rem;
+    box-shadow: 0 0 1rem rgba(0,0,0, 0.5);
+    font-size: 8vmin;
+    color: #0E0F3B;
+    background-color: #C1839F;
+}
+.reset-btn {
+    padding: 1rem;
+    font-size: 1.25rem;
+    background-color: #C1839F;
+    color: #ffffff;
+    border-radius: 1rem;
+    border: none;
+}
+#new-btn {
+    padding: 1rem;
+    margin-top: 20px;
+    font-size: 1.25rem;
+    background-color: #C1839F;
+    color: #ffffff;
+    border-radius: 1rem;
+    border: none;
+}
+#msg {
+    color: #3C3C3C;
+    font-size: 45px;
+    font-weight: bold;
+    text-shadow: 2px 2px 10px #F5F5F5;
+    animation: pop 0.6s ease-in-out;
+    text-align: center;
+}
+.msg-container {
+    height: 100vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.hide {
+    display: none;
+}
+@keyframes pop {
+    0% {
+        transform: scale(0.5);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+#icon {
+    font-size: 20vmin;
+}
+body:has(.msg-container:not(.hide)) main {
+        display: none;
+        gap: 2rem;
+}
+
+/* Mobile Congratulations Design */
+
+@media screen and (max-width: 480px) {
+
+    main h1 {
+        font-size: 40px;
+        margin-top: 30px;
+    }
+    .contaner {
+        height: 70vh;
+    }
+
+    .msg-container:not(.hide) {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        min-height: 100vh;
+        background: linear-gradient(135deg, #00c9a7, #00b4db);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 25px;
+        padding: 20px;
+        box-sizing: border-box;
+        z-index: 100;
+    }
+
+    #icon {
+        font-size: clamp(90px, 20vw, 120px);
+        animation: pop 0.6s ease-in-out;
+    }
+
+    #msg {
+        font-size: clamp(25px, 7vw, 38px);
+        color: #26345c;
+    }
+
+    #new-btn {
+        padding: 15px 30px;
+        margin-top: 20px;
+        font-size: 20px;
+        background: #ed25ce;
+        color: white;
+        border-radius: 18px;
+        border: none;
+    }
+
+    body:has(.msg-container:not(.hide)) main {
+        display: none;
+    }
+}
+.social-btn{
+    display: flex;
+    justify-content: left;
+    
+    margin: 20px;
+}
+.social-btn a{
+    width: 50px;
+    height: 30px;
+    padding: 12px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 50px;
+    font-size: 16px;
+    color: #ffffff;
+}
+.social-btn a:hover{
+    background-color: #00695C
+}
+.home{
+    background-color: #C1839F;
+}
