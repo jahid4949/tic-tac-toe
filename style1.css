@@ -99,7 +99,7 @@ body:has(.msg-container:not(.hide)) main {
         margin-top: 30px;
     }
     .contaner {
-        height: 60vh;
+        height: 70vh;
     }
 
     .msg-container:not(.hide) {
