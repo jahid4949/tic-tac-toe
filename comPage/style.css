@@ -157,7 +157,7 @@ body:has(.msg-container:not(.hide)) main {
         margin-top: 30px;
     }
     .game-container {
-        height: 61vh;
+        height: 50vh;
     }
 
     .msg-container:not(.hide) {
